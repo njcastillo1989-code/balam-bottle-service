@@ -352,3 +352,6 @@ footer {
 .currency-head span:nth-child(n+2) { text-align: right; }
 .product .price { font-variant-numeric: tabular-nums; }
 @media (max-width: 380px) { .product { grid-template-columns: minmax(0,1fr) 4.8em 4.1em; gap: 4px; } }
+
+/* Separar el menu del logotipo en computadora */
+@media (min-width: 951px) { .masthead { margin-bottom: 40px; } }
