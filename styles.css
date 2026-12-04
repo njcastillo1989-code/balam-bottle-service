@@ -344,3 +344,11 @@ footer {
 .category-vodka { order: 5; }
 .category-gin { order: 6; }
 .category-other { order: 99; }
+
+/* Columnas de precios alineadas */
+.category { width: 100%; }
+.product { display: grid; grid-template-columns: minmax(0,1fr) minmax(64px,auto) minmax(55px,auto); grid-template-columns: minmax(0,1fr) 5.1em 4.5em; gap: 6px; }
+.currency-head { color: #ffd477; font-size: inherit; font-weight: 900; border-bottom: 1px solid #a77b35; margin-bottom: 6px; }
+.currency-head span:nth-child(n+2) { text-align: right; }
+.product .price { font-variant-numeric: tabular-nums; }
+@media (max-width: 380px) { .product { grid-template-columns: minmax(0,1fr) 4.8em 4.1em; gap: 4px; } }
